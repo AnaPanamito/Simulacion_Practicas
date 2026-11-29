@@ -59,3 +59,25 @@ cmp py.csv lcg_java.csv && echo "Secuencias identicas"
 ## Notas
 - X₀ es la semilla y se lista como n = 0.
 - Si ejecutas los programas, los CSV y la gráfica se sobrescriben.
+
+Preguntas de control 
+
+1. ¿Qué significa pseudoaleatorio?
+
+Significa que los números parecen generados al azar, pero en realidad se producen mediante un algoritmo matemático que sigue una secuencia determinada.
+
+2. ¿Qué función cumple la semilla?
+
+La semilla es el valor inicial que utiliza el algoritmo para generar una secuencia de números pseudoaleatorios. Si se utiliza la misma semilla, se obtiene la misma secuencia.
+
+3. ¿Qué significa período?
+
+Es la cantidad de números que genera un algoritmo antes de que la secuencia comience a repetirse nuevamente.
+
+4. ¿Qué ocurre si se utilizan parámetros inadecuados?
+
+Se pueden generar secuencias cortas, repetitivas o con una distribución poco uniforme, afectando la calidad de los números pseudoaleatorios.
+
+5. ¿Qué ventaja tiene implementar el mismo algoritmo en dos lenguajes?
+
+Permite comprobar y comparar los resultados, verificar que ambos lenguajes generen la misma secuencia y detectar posibles errores de implementación.
