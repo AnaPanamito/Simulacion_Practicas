@@ -76,6 +76,5 @@ Para `λ < μ`, `ρ=λ/μ`, `L=λ/(μ−λ)`, `Lq=λ²/[μ(μ−λ)]`, `W=1/(μ�
 
 **Limitaciones experimentales:** se detienen las llegadas y la observación al alcanzar el horizonte `T`, aunque queden paquetes pendientes. Las métricas teóricas son de largo plazo y pueden diferir, especialmente con `λ ≈ μ`, por transitorios, varianza aleatoria y censura de servicios pendientes. Para estimaciones mejores: más duración, varias semillas, intervalos de confianza y/o un periodo de calentamiento. Las unidades de tasas y tiempo son arbitrarias pero coherentes (p. ej., paquetes/minuto y minutos). No confundir velocidad de reproducción con tiempo de simulación.
 
-## Preguntas de control (resumen)
+## Preguntas de control 
 
-M/M/1: primera M, llegadas Poisson / entre llegadas exponencial; segunda M, servicios exponenciales; 1, un único servidor. `λ` llegadas por unidad de tiempo, `μ` servicios por unidad de tiempo. `ρ=λ/μ` mide carga; si `λ≥μ`, no existe equilibrio estacionario con espera finita. `W` incluye servicio; `Wq` es solo espera. `L` incluye cola + servicio; `Lq`, solo cola. La exponencial modela tiempos sin memoria. Con `λ→μ⁻` crecen las esperas y longitud de cola; SimPy realiza eventos discretos, no impone una distribución por sí mismo: la distribución se elige en `rng.expovariate`. Los resultados simulados difieren por horizonte finito y aleatoriedad. Si `λ>μ` indefinidamente, la cola crece sin límite en promedio.
