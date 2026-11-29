@@ -76,5 +76,4 @@ Para `λ < μ`, `ρ=λ/μ`, `L=λ/(μ−λ)`, `Lq=λ²/[μ(μ−λ)]`, `W=1/(μ�
 
 **Limitaciones experimentales:** se detienen las llegadas y la observación al alcanzar el horizonte `T`, aunque queden paquetes pendientes. Las métricas teóricas son de largo plazo y pueden diferir, especialmente con `λ ≈ μ`, por transitorios, varianza aleatoria y censura de servicios pendientes. Para estimaciones mejores: más duración, varias semillas, intervalos de confianza y/o un periodo de calentamiento. Las unidades de tasas y tiempo son arbitrarias pero coherentes (p. ej., paquetes/minuto y minutos). No confundir velocidad de reproducción con tiempo de simulación.
 
-## Preguntas de control 
 
