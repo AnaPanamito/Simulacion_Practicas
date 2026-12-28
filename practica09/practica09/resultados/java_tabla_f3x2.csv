@@ -1,0 +1,4 @@
+candidatos,aceptados,rechazados,eficiencia_pct,eficiencia_teorica_pct,media_aceptados,media_teorica,varianza_aceptados,varianza_teorica
+1000,321,679,32.10,33.33,0.7549,0.7500,0.0350,0.0375
+5000,1673,3327,33.46,33.33,0.7410,0.7500,0.0413,0.0375
+10000,3385,6615,33.85,33.33,0.7483,0.7500,0.0388,0.0375
