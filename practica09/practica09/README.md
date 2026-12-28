@@ -6,7 +6,7 @@
 | **Carrera** | Computación – FEIRNNR, Universidad Nacional de Loja |
 | **Unidad** | U2: Generación de números pseudoaleatorios y generación de variables aleatorias |
 | **Docente** | José O. Guamán Q. |
-| **Práctica** | Nro. 09 (no calificada, necesaria para la siguiente práctica) |
+| **Práctica** | Nro. 09 |
 
 ---
 
